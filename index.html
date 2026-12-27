@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Web Developer</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- Ambient Background Glow -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <a href="#home" class="logo">portfolio<span>.</span></a>
+
+        <nav class="nav-pill" aria-label="Primary Navigation">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-socials">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://discord.com" target="_blank" rel="noopener noreferrer" aria-label="Discord">
+                <i class="fa-brands fa-discord"></i>
+            </a>
+            <a href="#contact" aria-label="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" class="mobile-link active">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="home" class="hero section">
+        <div class="hero-content reveal">
+            <h1 class="hero-title">Hi, im Nelam Sagar</h1>
+            <h2 class="hero-role">
+                <span id="typing-text">Web Developer</span><span class="cursor">|</span>
+            </h2>
+            <p class="hero-desc">
+
+                I am a final year undergraduate pursuing a degree in Web Development, with hands-on experience in
+                building responsive websites and web applications. My focus is on creating clean, accessible, and
+                performant code while staying current with industry standards and modern frameworks.
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Hire Me</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal">
+            <div class="avatar-orbit-wrapper">
+                <!-- Main Glowing Avatar Circle -->
+                <div class="avatar-ring">
+                    <img src=" Red Smoke Portrait Badge.png  " alt="">
+                </div>
+
+                <!-- Orbiting Tech Icons -->
+                <div class="orbit-ring">
+                    <div class="orbit-icon" style="--i: 0;" title="HTML5">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <div class="orbit-icon" style="--i: 1;" title="CSS3">
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <div class="orbit-icon" style="--i: 2;" title="JavaScript">
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                    <div class="orbit-icon" style="--i: 3;" title="React">
+                        <i class="fa-brands fa-react"></i>
+                    </div>
+                    <div class="orbit-icon" style="--i: 4;" title="Git">
+                        <i class="fa-brands fa-git-alt"></i>
+                    </div>
+                    <div class="orbit-icon" style="--i: 5;" title="Figma">
+                        <i class="fa-brands fa-figma"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="about section">
+        <h2 class="section-title reveal">About Me</h2>
+
+        <div class="about-grid">
+            <div class="about-image-card reveal">
+
+                <img src="WhatsApp Image 2026-12-27 at 11.28.06 AM.jpeg " alt="">
+            </div>
+
+            <div class="about-info reveal">
+                <p>
+                    I am a final year undergraduate pursuing a degree in Web Development, with hands-on experience in
+                    building responsive websites and web applications. My focus is on creating clean, accessible, and
+                    performant code while staying current with industry standards and modern frameworks.
+                </p>
+                <p>
+                    I'm currently a Computer Science student where I've developed a deep
+                    interest in designing intuitive and visually appealing user interfaces
+                    that bring ideas to life on the web.
+                </p>
+                <p>Currently seeking internships and junior developer roles where I can contribute to real-world
+                    projects, collaborate with teams, and grow as an engineer.
+                </p>
+
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h3>Education</h3>
+                        <p class="info-date">2027 - Present</p>
+                        <p>Artificall Intellgence Student,
+                            Sri Mittapali College of Engeneering
+                        </p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Experience</h3>
+                        <p class="info-date"></p>
+                        <p>I do real time projects </p>
+                    </div>
+                    <div class="info-card">
+                        <h3>Technical skills</h3>
+                        <p>
+                            HTML, CSS, JAVA SCRIPT, JAVA, PYTHON, UI/UX desing
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="projects section">
+        <h2 class="section-title reveal">Projects</h2>
+
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card reveal">
+                <div class="project-thumb">
+                    <img src="Screenshot 2026-12-27 200742.png" alt="login page" />
+                </div>
+                <div class="project-body">
+                    <h3>login page</h3>
+                    <p>modern login page smooth animations and clean UI.</p>
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-sm btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-sm btn-outline">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card reveal">
+                <div class="project-thumb">
+                    <img src="Screenshot 2026-12-27 200706.png" alt="2D site of SIP THEROY " />
+                </div>
+                <div class="project-body">
+                    <h3>2D SIP THEROY</h3>
+                    <p>Pixel-art ordering juice site built.</p>
+                    <div class="tech-tags">
+                        <span>js</span><span>html</span>
+                        <span>css</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-sm btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-sm btn-outline">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card reveal">
+                <div class="project-thumb">
+                    <img src="assets/project3.svg" alt="To Do List App Preview" />
+                </div>
+                <div class="project-body">
+                    <h3>To Do List</h3>
+                    <p>
+                        A To-Do List application that helps users organize tasks with
+                        descriptions, dates, and priority levels.
+                    </p>
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JS</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-sm btn-primary">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-sm btn-outline">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- ================= CONTACT SECTION ================= -->
+            <section id="contact" class="contact section">
+                <h2 class="section-title reveal">Get In Touch</h2>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <p class="contact-lead">
+                            Let's collaborate! I am always open to discussing exciting projects
+                            and new opportunities.
+                        </p>
+
+                        <ul class="contact-details">
+                            <li>
+                                <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                                <span>nelamsagar2@gmail.com</span>
+                            </li>
+                            <li>
+                                <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                                <span>+79 7995188654</span>
+                            </li>
+                            <li>
+                                <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                <span>Ganikapudi, India</span>
+                            </li>
+                        </ul>
+
+                        <div class="contact-socials">
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer"
+                                aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer"
+                                aria-label="WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required />
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required />
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            Send Message
+                        </button>
+                        <p class="form-status" id="formStatus"></p>
+                    </form>
+                </div>
+            </section>
+
+
+            <script src="scripts.js"></script>
+</body>
+
+</html>
